@@ -1,3 +1,3 @@
 # Terminal output paste demo
-https://github.com/user-attachments/assets/c49536c3-29f3-4a24-a961-5c94c880f84c
+https://github.com/user-attachments/assets/3338527a-00be-4179-9aea-b5a7fe503f01
 
